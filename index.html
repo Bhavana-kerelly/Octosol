@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Octosol</title>
+
+  <!-- Tailwind CSS CDN Link -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Optional: Tailwind config for colors/fonts -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+          inter: ['Inter', 'sans-serif'],
+        },
+          colors: {
+            purple: {
+              100: '#EAE4FF',
+              600: '#7C3AED',
+              700: '#6B21A8',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body>
+  <!-- Tailwind Header: Matches Screenshot -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <!-- Logo -->
+      <a href="#" class="flex items-center text-gray-900 font-bold text-xl">
+        <img src="Logo.png" alt="Octosol" class="h-12 w-auto mr-2 mt-4">
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center space-x-6 text-gray-800 font-medium">
+        
+        <a href="#" class="hover:text-purple-600">Home</a>
+        <a href="#" class="hover:text-purple-600">About</a>
+        <a href="#" class="hover:text-purple-600">Solutions</a>
+
+        <div class="relative group">
+          <button class="hover:text-purple-600 flex items-center gap-1">
+            Services
+          </button>
+          <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-md mt-2 w-40">
+            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Business Consulting</a>
+            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Software Development</a>
+             <a href="#" class="block px-4 py-2 hover:bg-gray-100">Data Analysis</a>
+          </div>
+        </div>
+
+        <a href="#" class="hover:text-purple-600">Case Studies</a>
+        
+      </nav>
+
+      <!-- Buttons -->
+      <div class="flex items-center space-x-4 ml-4">
+        <a href="#" class="hidden md:inline-block px-4 py-2 bg-purple-100 text-purple-700 font-medium rounded-md hover:bg-purple-200 transition">
+          Contact
+        </a>
+        <!-- <a href="#" class="px-4 py-2 bg-gray-900 text-white font-medium rounded-md hover:bg-gray-800 transition">
+          Book a Demo
+        </a> -->
+      </div>
+    </div>
+  </header>
+
+
+  <!-- Hero Section -->
+<section class="bg-white py-16 px-8">
+  <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between ">
+    <div class="max-w-2xl">
+      <h1 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-8 pl-12 ">
+        Build Your<br>
+        Brand With Trusted<br>
+        Tech Partners
+      </h1>
+      <p class="text-lg text-gray-600 mb-8 pl-12 pb-4">
+       Expert solutions backed by performance-driven insight
+      </p>
+      <div class="flex flex-wrap gap-4 pl-12 mb-12">
+        <a href="#" class="bg-purple-600 text-white px-6 py-3  rounded-md font-medium ">
+          Know more
+        </a>
+        <!-- <a href="#" class="border border-gray-300 text-gray-900 px-6 py-3 rounded-md font-medium hover:bg-gray-100 transition flex items-center">
+          Watch a Video ▶
+        </a> -->
+      </div>
+    </div>
+    <div class="mt-8 lg:mt-0 lg:ml-13 pr-14">
+      <img src="banner-img.png" alt="system image " class="rounded-lg shadow-lg w-full max-w-md">
+    </div>
+  </div>
+</section>
+
+
+<!-- Insights Meet Action Section -->
+<section class="bg-gray-50 py-16 px-8">
+  <div class="max-w-4xl mx-auto text-center">
+    <p class="text-sm font-medium text-purple-600 mb-2">WHY CHOOSE TELLIUS</p>
+    <h2 class="text-3xl font-bold text-gray-900 mb-4">Insights Meet Action</h2>
+    <p class="text-lg text-gray-600 mb-8">
+      Unify internal and external data, surface AI-powered insights, and turn confident, data</br>-driven decisions into action—without complexity.
+    </p>
+
+    <div class="flex justify-center gap-4 ">
+      <span class="bg-purple-600 text-white px-6 py-2 rounded-full font-medium">
+        Combining internal & external data
+      </span>
+      <span class="bg-gray-200 text-gray-800 px-6 py-2 rounded-full font-medium">
+        Conversational self-service
+      </span>
+      <span class="bg-gray-200 text-gray-800 px-6 py-2 rounded-full font-medium">
+        AI-driven Automated Insights & Narratives
+      </span>
+      <span class="bg-gray-200 text-gray-800 px-6 py-2 rounded-full font-medium">
+        Agent Assisted
+      </span>
+    </div>
+  </div>
+</section>
+
+
+ <!-- Add this section after the 'Insights Meet Action Section' -->
+<section class="bg-white py-20 px-4">
+  <div class="max-w-7xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+      Break Data Silos, Unlock Commercial Insights
+    </h2>
+    <p class="text-gray-600 text-lg max-w-3xl mx-auto mb-10">
+      Seamlessly integrate retail, supply chain, and market data to uncover hidden growth opportunities, optimize trade promotions, and enhance category performance. Gain real-time insights to drive smarter, more profitable decisions in CPG.
+    </p>
+
+    <!-- Main Query Box -->
+    <div class="bg-white shadow-lg border-2 border-purple-100 rounded-xl px-6 py-4 inline-block mb-6 text-lg font-medium text-gray-800">
+      How can I optimize my commercial strategy to drive growth and efficiency?
+    </div>
+
+    <!-- Arrows -->
+    <div class="text-purple-600 text-3xl mb-6">&#8595; &#8595;</div>
+
+    <!-- Insights Row -->
+    <div class="flex flex-wrap justify-center gap-4 mb-10">
+      <span class="bg-purple-600 text-white px-4 py-2 rounded-md text-sm">Market Share</span>
+      <span class="bg-purple-600 text-white px-4 py-2 rounded-md text-sm">Price Elasticity</span>
+      <span class="bg-purple-600 text-white px-4 py-2 rounded-md text-sm">Promotion Effectiveness</span>
+      <span class="bg-purple-600 text-white px-4 py-2 rounded-md text-sm">SKU Performance</span>
+      <span class="bg-purple-600 text-white px-4 py-2 rounded-md text-sm">Customer Segment Performance</span>
+      <span class="bg-purple-600 text-white px-4 py-2 rounded-md text-sm">Channel Performance</span>
+      <span class="bg-purple-600 text-white px-4 py-2 rounded-md text-sm">Pack Size Performance</span>
+    </div>
+
+    <!-- Logos Row -->
+    <div class="flex flex-wrap justify-center gap-6">
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Notion_app_logo.png" class="h-8" alt="Logo1" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" class="h-8" alt="Logo2" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://cdn.iconscout.com/icon/free/png-256/free-walmart-282210.png" class="h-8" alt="Logo3" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://cdn-icons-png.flaticon.com/512/3081/3081964.png" class="h-8" alt="Logo4" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://cdn.iconscout.com/icon/free/png-256/free-target-2-282096.png" class="h-8" alt="Logo5" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://cdn.iconscout.com/icon/free/png-256/free-shopify-3-761739.png" class="h-8" alt="Logo6" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/SAP_2011_logo.svg" class="h-8" alt="Logo7" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://cdn.iconscout.com/icon/free/png-256/free-salesforce-282243.png" class="h-8" alt="Logo8" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Ipsos_logo_2022.svg" class="h-8" alt="Logo9" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Tableau_Logo.png" class="h-8" alt="Logo10" />
+      </div>
+      <div class="w-16 h-16 bg-white rounded-xl shadow-md flex items-center justify-center border border-purple-100">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Sprout_Social_logo.svg" class="h-8" alt="Logo11" />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Use Cases Section -->
+<section class="bg-[#fbfaff] py-20 px-6 rounded-t-3xl">
+  <div class="max-w-5xl mx-auto text-center">
+    <p class="text-sm font-medium text-purple-600 tracking-wide mb-2">WHERE DATA MEETS ACTION</p>
+    <h2 class="text-4xl font-bold text-gray-900 mb-4">Use Cases</h2>
+    <p class="text-lg text-gray-700">
+      Check out the real-world applications that turn messy data into streamlined </br> solutions—fueling breakthroughs across your organization
+    </p>
+  </div>
+</section>
+
+<!-- Use Cases Tabs + Content -->
+<section class="bg-[#fbfaff] px-6 pb-20">
+  <div class="max-w-7xl mx-auto">
+    <!-- Tabs -->
+    <div class="flex flex-wrap justify-center gap-8 text-lg font-medium text-gray-800 border-b border-gray-200 mb-10 overflow-x-auto">
+      <button class="pb-3 px-4 border-b-2 border-purple-600 text-purple-600 whitespace-nowrap">
+        Category & Consumer Insights
+      </button>
+      <button class="pb-3 px-4 hover:text-purple-600 whitespace-nowrap">Revenue Optimization</button>
+      <button class="pb-3 px-4 hover:text-purple-600 whitespace-nowrap">Promotion Optimization</button>
+      <button class="pb-3 px-4 hover:text-purple-600 whitespace-nowrap">Supply Chain Intelligence</button>
+    </div>
+
+    <!-- Content -->
+    <div class="flex flex-col lg:flex-row items-center gap-12 pl-12 ">
+      <!-- Left Content -->
+      <div class="flex-1 space-y-10">
+        <div>
+          <h3 class="text-2xl font-semibold text-gray-900 mb-2">Dominate Your Category</h3>
+          <p class="text-gray-600 mb-4">
+            Leverage AI-driven Category Management strategies. Monitor category trends across channels and geographies.
+            Surface the optimal product assortment, pricing, and promotions to outmaneuver competitors and captivate shoppers.
+          </p>
+          <a href="#" class="text-purple-600 font-medium flex items-center gap-1 hover:underline">Learn more →</a>
+        </div>
+
+        <div>
+          <h3 class="text-2xl font-semibold text-gray-900 mb-2">Uncover Shopper & Consumer Insights</h3>
+          <p class="text-gray-600 mb-4">
+            Empower your teams with deep Shopper Insights. Reveal real-time shifts in consumer preferences and buying behavior.
+            Easily spot emerging trends, segment shoppers by demand drivers, and personalize engagement to boost loyalty.
+          </p>
+          <a href="#" class="text-purple-600 font-medium flex items-center gap-1 hover:underline">Learn more →</a>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="flex-1">
+        <img src="your-image-placeholder.png" alt="Chart/Insights UI" class="rounded-2xl shadow-lg pr-12">
+        <div class="bg-white mt-4 p-4 rounded-xl shadow-md text-sm text-gray-700">
+          <span class="bg-purple-100 text-purple-700 px-2 py-1 rounded-full text-xs font-medium mb-2 inline-block">🧠 AI Insights</span><br>
+          Drinks category grew 18% in Northeast due to strong promo lift in convenience channel.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-gradient-to-br from-purple-600 to-purple-800 text-white p-12 rounded-2xl text-center ">
+  <h1 class="text-4xl md:text-5xl font-bold mb-6 pt-12">
+    Transform CPG & E-Commerce</br>Analytics with AI-Driven</br>Intelligence
+  </h1>
+  <p class="text-lg md:text-xl mb-8 ">
+    Harness AI to integrate data, uncover deep consumer insights, and optimize decision-</br>making across supply chain, marketing, and sales strategies.
+  </p>
+  <div class="pb-12">
+  <button class="text-base px-6 py-3 rounded-md bg-white text-purple-700 font-semibold hover:bg-purple-100 transition ">
+    Book a Demo
+  </button>
+  </div>
+</section>
+
+
+<section class="text-center px-6 md:px-16 py-12">
+  <h2 class="text-4xl font-bold mb-4">
+    Connect Your Critical CPG Data Sources to</br>Power Real-Time Insights
+  </h2>
+  <p class="text-sm max-w-3xl mx-auto mb-12 text-gray-600">
+    By uniting your CRM, product analytics, marketing data, and more, you gain a complete, AI-driven view of your software and technology business—
+    letting you rapidly understand usage trends, reduce churn, and accelerate revenue growth.
+  </p>
+
+  <div class="flex flex-col lg:flex-row justify-center items-center gap-10 bg-[#f9f8ff] p-8 rounded-2xl shadow">
+    
+    <!-- Left Side -->
+    <div class="space-y-4 text-left text-sm text-gray-700">
+      <p>✔ IRi Growth delivered</p>
+      <p>✔ NielsenIQ</p>
+      <p>✔ POS Data</p>
+      <p>✔ SKU Data</p>
+      <p>✔ Retailer</p>
+      <p>✔ Weather</p>
+      <p>✔ IoT</p>
+    </div>
+
+    <!-- Center Graph Content -->
+    <div class="bg-white p-6 rounded-xl shadow w-full max-w-md text-sm">
+      <p class="font-medium mb-2">Which channels—offline and online—are driving brand growth and why?</p>
+      <ul class="list-disc pl-5 text-left text-gray-700 space-y-2 mb-4">
+        <li>Analyzed multi-channel sales trends across eCommerce and brick-and-mortar stores</li>
+        <li>Segmented data based on demographics, product, channel</li>
+        <li>Identified growth influencers: promo, availability, digital ads</li>
+      </ul>
+      <div class="bg-gray-100 p-4 rounded text-left">
+        <strong class="block mb-2">Top 3 Growth-Driving Channels</strong>
+        <ol class="list-decimal pl-5">
+          <li>DTC eCommerce: strong repeat purchases in urban markets</li>
+          <li>Mass Retail (Walmart, Target): driven by promo + shelf visibility</li>
+          <li>Social Commerce (IG, TikTok Shop): Gen Z & Millennials</li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="text-left text-sm space-y-6">
+      <div>
+        <h4 class="font-semibold">CATEGORY & CONSUMER INSIGHTS</h4>
+        <ul class="list-disc pl-5 text-gray-700">
+          <li>Category Management</li>
+          <li>Shopper Insights</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold">REVENUE & PROMOTION ANALYSIS</h4>
+        <ul class="list-disc pl-5 text-gray-700">
+          <li>Omnichannel Analysis</li>
+          <li>Trade Spend ROI Analysis</li>
+          <li>Promo Effectiveness & Lift</li>
+          <li>Campaign Personalization</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold">OPERATIONAL EXCELLENCE</h4>
+        <ul class="list-disc pl-5 text-gray-700">
+          <li>Supply Chain Optimization</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="text-center py-16 bg-white">
+  <h2 class="text-4xl font-bold mb-12 text-gray-900">
+    Unleash the full power of data
+  </h2>
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 max-w-6xl mx-auto">
+    <div class="bg-[#f5f3ff] rounded-xl p-6 shadow text-purple-700">
+      <p class="text-3xl font-bold">97%</p>
+      <p class="text-sm text-gray-700 mt-2">Customers recommend Tellius</p>
+    </div>
+    <div class="bg-[#f5f3ff] rounded-xl p-6 shadow text-purple-700">
+      <p class="text-3xl font-bold">16x</p>
+      <p class="text-sm text-gray-700 mt-2">Faster time to insights</p>
+    </div>
+    <div class="bg-[#f5f3ff] rounded-xl p-6 shadow text-purple-700">
+      <p class="text-3xl font-bold">185+</p>
+      <p class="text-sm text-gray-700 mt-2">Hours freed up for each user annually</p>
+    </div>
+    <div class="bg-[#f5f3ff] rounded-xl p-6 shadow text-purple-700">
+      <p class="text-3xl font-bold">92%</p>
+      <p class="text-sm text-gray-700 mt-2">Insights and actions automated with AI</p>
+    </div>
+    <div class="bg-[#f5f3ff] rounded-xl p-6 shadow text-purple-700">
+      <p class="text-3xl font-bold">&gt;100M+</p>
+      <p class="text-sm text-gray-700 mt-2">Boost to our customers bottom line</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Testimonial Section -->
+<section class="bg-white py-20 px-4 text-center">
+  <div class="max-w-4xl mx-auto">
+    <p class="text-2xl md:text-3xl font-semibold text-gray-900 leading-relaxed mb-8">
+      “Every time an executive asks about performance dips, we show them the chain of insights and next-step workflows—no more pivot table nightmares.”
+    </p>
+    <p class="text-gray-700 text-base mb-6">
+      Head of Business Intelligence,<br />
+      <a href="#" class="text-purple-600 hover:underline font-medium">Global Consumer Goods</a>
+    </p>
+
+    <!-- Navigation Arrows -->
+    <div class="flex justify-center items-center gap-4">
+      <button class="w-10 h-10 border border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-100 transition">
+        &#8592;
+      </button>
+      <button class="w-10 h-10 border border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-100 transition">
+        &#8594;
+      </button>
+    </div>
+  </div>
+</section>
+
+
+<footer class="bg-gradient-to-br from-purple-700 to-purple-800 text-white px-8 py-16">
+    <div class="max-w-7xl mx-auto">
+      <div class=" mb-12 flex flex-wrap justify-between mb-10">
+        <div>
+        <h2 class="text-3xl font-bold mb-2">Start your 30-day free trial</h2>
+        <p class="text-lg text-purple-100 max-w-xl mx-auto">No pressure—we’ll show you how our platform works, so you can decide if a trial is right for you.</p></div>
+        <button class="mt-6 bg-white text-purple-700 font-semibold px-6 py-3 rounded-md hover:bg-purple-100 transition">Book a Demo</button>
+      </div>
+      <hr class="border-gray-300 opacity-70">
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-sm mt-12">
+        <img src="Logo.png" alt="Octosol" class="h-12 w-auto mr-2 mt-4">
+        <div>
+          <h4 class="font-semibold text-purple-100 mb-2">Product</h4>
+          <ul class="space-y-1">
+            <li><a href="#" class="hover:underline">Platform Overview</a></li>
+            <li><a href="#" class="hover:underline">Conversational AI</a></li>
+            <li><a href="#" class="hover:underline">Connect</a></li>
+            <li><a href="#" class="hover:underline">AI Insights</a></li>
+            <li><a href="#" class="hover:underline">Visualizations & Narratives</a></li>
+            <li><a href="#" class="hover:underline">AI Agents & Agentic Flows</a></li>
+            <li><a href="#" class="hover:underline">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold text-purple-100 mb-2">Industries</h4>
+          <ul class="space-y-1">
+            <li><a href="#" class="hover:underline">Pharma & Life Sciences</a></li>
+            <li><a href="#" class="hover:underline">Consumer Goods & eCommerce</a></li>
+            <li><a href="#" class="hover:underline">Software & Tech</a></li>
+            <li><a href="#" class="hover:underline">Healthcare</a></li>
+            <li><a href="#" class="hover:underline">Financial Services</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold text-purple-100 mb-2">Resources</h4>
+          <ul class="space-y-1">
+            <li><a href="#" class="hover:underline">Read</a></li>
+            <li><a href="#" class="hover:underline">Watch</a></li>
+            <li><a href="#" class="hover:underline">Learn</a></li>
+            <li><a href="#" class="hover:underline">What’s New</a></li>
+            <li><a href="#" class="hover:underline">Documentation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold text-purple-100 mb-2">Company</h4>
+          <ul class="space-y-1">
+            <li><a href="#" class="hover:underline">About us</a></li>
+            <li><a href="#" class="hover:underline">Careers</a></li>
+            <li><a href="#" class="hover:underline">Customers</a></li>
+            <li><a href="#" class="hover:underline">Contact</a></li>
+            <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+            <li><a href="#" class="hover:underline">EULA</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="text-center text-purple-300 text-xs mt-12">
+        © 2025 Tellius. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
